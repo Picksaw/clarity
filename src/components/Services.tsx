@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { CLINIC_CONFIG } from '../config/clinicConfig';
-import { ArrowLeft, Plus } from 'lucide-react';
+import { CLINIC_CONFIG, CLINIC_TEXT } from '../config/clinicConfig';
+import { ArrowLeft, Plus, X } from 'lucide-react';
 
 interface ServicesProps {
   onNavigate?: (targetId: string) => void;
@@ -8,6 +8,7 @@ interface ServicesProps {
 
 export const Services: React.FC<ServicesProps> = ({ onNavigate }) => {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
+  const [selectedServiceIndex, setSelectedServiceIndex] = useState<number | null>(null);
 
   const services = [
     {
@@ -57,6 +58,15 @@ export const Services: React.FC<ServicesProps> = ({ onNavigate }) => {
     }
   };
 
+  const openServiceModal = (e: React.MouseEvent, index: number) => {
+    e.preventDefault();
+    setSelectedServiceIndex(index);
+  };
+
+  const closeServiceModal = () => setSelectedServiceIndex(null);
+
+  const selectedService = selectedServiceIndex !== null ? services[selectedServiceIndex] : null;
+
   return (
     <section
       id="services"
@@ -97,17 +107,19 @@ export const Services: React.FC<ServicesProps> = ({ onNavigate }) => {
             const isHovered = hoveredIndex === index;
 
             return (
-              <div
+              <button
                 key={service.numEn}
+                onClick={(e) => openServiceModal(e, index)}
                 onMouseEnter={() => setHoveredIndex(index)}
                 onMouseLeave={() => setHoveredIndex(null)}
-                className={`group relative transition-all duration-300 py-8 lg:py-10 px-4 sm:px-6 rounded-2xl ${
+                className={`group relative transition-all duration-300 py-8 lg:py-10 px-4 sm:px-6 rounded-2xl w-full text-right ${
                   isHovered ? 'bg-[#FFFDFC] shadow-[0_8px_30px_rgba(32,58,67,0.04)]' : 'bg-transparent'
                 }`}
+                aria-label={`جزئیات ${service.name}`}
               >
-                {/* Subtle animated highlight line on right border */}
+                {/* Subtle animated highlight line on left border (RTL) */}
                 <div
-                  className={`absolute right-0 top-1/2 -translate-y-1/2 w-1 bg-[#D9A6AE] rounded-full transition-all duration-300 ${
+                  className={`absolute left-0 top-1/2 -translate-y-1/2 w-1 bg-[#D9A6AE] rounded-full transition-all duration-300 ${
                     isHovered ? 'h-3/4 opacity-100' : 'h-0 opacity-0'
                   }`}
                 />
@@ -150,7 +162,7 @@ export const Services: React.FC<ServicesProps> = ({ onNavigate }) => {
                   </div>
 
                 </div>
-              </div>
+              </button>
             );
           })}
         </div>
@@ -165,6 +177,109 @@ export const Services: React.FC<ServicesProps> = ({ onNavigate }) => {
         </div>
 
       </div>
+
+      {/* Service Detail Modal */}
+      {selectedService && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#203A43]/60 backdrop-blur-sm" role="dialog" aria-modal="true">
+          <div
+            className="relative w-full max-w-2xl bg-[#FFFDFC] rounded-[24px] shadow-2xl transform-gpu animate-modal-fade-in"
+          >
+            {/* Header */}
+            <div className="flex items-center justify-between p-6 sm:p-8 border-b border-[#D9A6AE]/20">
+              <div className="flex items-center gap-3">
+                <div className="w-3 h-3 rounded-full bg-gradient-to-r from-[#D9A6AE] to-[#CFE8F3]" />
+                <h2 className="text-lg sm:text-xl font-bold text-[#203A43]">
+                  جزئیات خدمت
+                </h2>
+              </div>
+              <button
+                onClick={closeServiceModal}
+                className="p-2 rounded-full hover:bg-[#F0D8DC]/50 transition-colors text-[#69767C] hover:text-[#203A43]"
+                aria-label="بستن"
+              >
+                <X className="w-5 h-5" />
+              </button>
+            </div>
+
+            {/* Content */}
+            <div className="p-6 sm:p-8">
+              <div className="space-y-6">
+                {/* Service Number */}
+                <div className="flex items-center gap-4">
+                  <span className="font-latin text-4xl font-bold text-[#D9A6AE]">
+                    {selectedService.numEn}
+                  </span>
+                  <div>
+                    <h3 className="text-xl font-bold text-[#203A43]">
+                      {selectedService.name}
+                    </h3>
+                    <span className="inline-block mt-1 px-3 py-1 rounded-full text-xs font-medium bg-[#D9A6AE]/20 text-[#D9A6AE]">
+                      {selectedService.tag}
+                    </span>
+                  </div>
+                </div>
+
+                {/* Description */}
+                <p className="text-base text-[#69767C] leading-relaxed pt-4 border-t border-[#CFE8F3]/30">
+                  {selectedService.desc}
+                </p>
+
+                {/* Additional Info */}
+                <div className="pt-4">
+                  <h4 className="font-bold text-[#203A43] mb-3">
+                    این خدمت شامل چه مواردی است؟
+                  </h4>
+                  <ul className="space-y-2 text-sm text-[#69767C]">
+                    <li className="flex items-start gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#D9A6AE] mt-2 flex-shrink-0" />
+                      <span>ارزیابی دقیق وضعیت پوست و نیازهای فردی</span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#D9A6AE] mt-2 flex-shrink-0" />
+                      <span>مشاوره تخصصی با پزشک متخصص</span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#D9A6AE] mt-2 flex-shrink-0" />
+                      <span>تنظیم برنامه مراقبتی شخصی‌سازی شده</span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#D9A6AE] mt-2 flex-shrink-0" />
+                      <span>پیگیری مستمر روند بهبود</span>
+                    </li>
+                  </ul>
+                </div>
+
+                {/* CTA */}
+                <div className="pt-6 flex flex-wrap gap-4">
+                  <button
+                    onClick={() => {
+                      closeServiceModal();
+                      if (onNavigate) onNavigate('#contact');
+                    }}
+                    className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#D9A6AE] text-[#FFFDFC] text-sm font-semibold hover:bg-[#D9A6AE]/90 transition-all"
+                  >
+                    رزرو مشاوره
+                    <ArrowLeft className="w-4 h-4" />
+                  </button>
+                  <button
+                    onClick={closeServiceModal}
+                    className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#FFFDFC] text-[#203A43] border-2 border-[#D9A6AE]/40 hover:border-[#D9A6AE] hover:bg-[#F0D8DC]/40 text-sm font-semibold transition-all"
+                  >
+                    بستن
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            {/* Decorative corners */}
+            <div className="absolute top-4 left-4 w-8 h-8 border-l-2 border-t-2 border-[#D9A6AE]/30 rounded-tl-[24px] pointer-events-none" />
+            <div className="absolute top-4 right-4 w-8 h-8 border-r-2 border-t-2 border-[#D9A6AE]/30 rounded-tr-[24px] pointer-events-none" />
+            <div className="absolute bottom-4 left-4 w-8 h-8 border-l-2 border-b-2 border-[#D9A6AE]/30 rounded-bl-[24px] pointer-events-none" />
+            <div className="absolute bottom-4 right-4 w-8 h-8 border-r-2 border-b-2 border-[#D9A6AE]/30 rounded-br-[24px] pointer-events-none" />
+          </div>
+        </div>
+      )}
+
     </section>
   );
 };
