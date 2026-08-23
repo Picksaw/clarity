@@ -35,8 +35,8 @@ export const CLINIC_TEXT = {
   // Hero Section (بخش معرفی اصلی)
   hero: {
     badge: "CLARITY · PRIVATE CLINIC",
-    headlineLine1: "زیباییِ طبیعی",
-    headlineLine2: "از دقت شروع می‌شود.",
+    headlineLine1: "سلامتی و شادابی از دقت شروع می‌شود.",
+    headlineLine2: "",
     description: "مراقبتی حرفه‌ای با تمرکز بر جزئیات، آرامش و نتیجه‌ای متناسب با ویژگی‌های هر فرد.",
     primaryCta: "مشاهده خدمات",
     secondaryCta: "تماس با کلینیک",

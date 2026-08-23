@@ -16,4 +16,18 @@ export default defineConfig({
       "@": path.resolve(__dirname, "src"),
     },
   },
+  server: {
+    host: '0.0.0.0',
+    port: 5173,
+    strictPort: true,
+    fs: {
+      strict: false,
+    },
+    cors: true,
+    hmr: {
+      clientPort: 5173,
+    },
+    // Allow the preview host
+    origin: 'http://5173-iudioh87qvxwtrktsnr4c.e2b.app',
+  },
 });
