@@ -23,7 +23,7 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F7FAFC] text-[#203A43] antialiased selection:bg-[#CFE8F3] selection:text-[#203A43] relative">
+    <div className="min-h-screen flex flex-col bg-[#E4F0F6] text-[#203A43] antialiased selection:bg-[#CFE8F3] selection:text-[#203A43] relative">
       {/* Ambient Fluid Background Aura (Flows smoothly with page scrolling) */}
       <AmbientBackgroundAura />
 

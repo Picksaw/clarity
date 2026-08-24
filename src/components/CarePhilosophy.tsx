@@ -33,7 +33,7 @@ export const CarePhilosophy: React.FC = () => {
     <section
       id="philosophy"
       ref={containerRef}
-      className="py-20 lg:py-28 relative bg-[#FFFDFC]"
+      className="py-20 lg:py-28 relative bg-[#F6E3E6]"
       aria-label="فلسفه مراقبت در کلینیک کلاریتی"
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8">

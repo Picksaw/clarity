@@ -58,7 +58,7 @@ export const OptimizedImage: React.FC<OptimizedImageProps> = ({
       {!isLoaded && (
         <div
           aria-hidden="true"
-          className="absolute inset-0 w-full h-full bg-gradient-to-r from-[#CFE8F3]/30 via-[#FFFDFC]/60 to-[#CFE8F3]/30 animate-pulse pointer-events-none z-0"
+          className="absolute inset-0 w-full h-full bg-gradient-to-r from-[#CFE8F3]/30 via-[#F6E3E6]/60 to-[#CFE8F3]/30 animate-pulse pointer-events-none z-0"
         />
       )}
 

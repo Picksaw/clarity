@@ -8,7 +8,7 @@ export const TrustStrip: React.FC = () => {
   return (
     <section className="relative z-10 -mt-2 mb-8" aria-label="ویژگی‌های کلیدی کلینیک کلاریتی">
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
-        <div className="rounded-2xl sm:rounded-3xl bg-[#FFFDFC] border border-[#CFE8F3] shadow-[0_4px_25px_rgba(32,58,67,0.03)] py-6 sm:py-7 px-6 sm:px-10">
+        <div className="rounded-2xl sm:rounded-3xl bg-[#F6E3E6] border border-[#CFE8F3] shadow-[0_4px_25px_rgba(32,58,67,0.03)] py-6 sm:py-7 px-6 sm:px-10">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 divide-y sm:divide-y-0 sm:divide-x sm:divide-x-reverse divide-[#CFE8F3]/50">
             {CLINIC_TEXT.trust.map((point, index) => {
               const Icon = TRUST_ICONS[index] || ShieldCheck;

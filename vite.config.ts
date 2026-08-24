@@ -27,7 +27,7 @@ export default defineConfig({
     hmr: {
       clientPort: 5173,
     },
-    // Allow the preview host
-    origin: 'http://5173-iudioh87qvxwtrktsnr4c.e2b.app',
+    // Allow e2b.app preview hosts
+    allowedHosts: ['.e2b.app'],
   },
 });

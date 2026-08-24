@@ -81,7 +81,7 @@ export const Modal: React.FC<ModalProps> = ({
       {/* Modal Container */}
       <div
         ref={modalRef}
-        className={`relative w-full ${sizeClasses[size]} bg-[#FFFDFC] rounded-[24px] shadow-2xl transform-gpu`}
+        className={`relative w-full ${sizeClasses[size]} bg-[#F6E3E6] rounded-[24px] shadow-2xl transform-gpu`}
       >
         {/* Header */}
         <div className="flex items-center justify-between p-6 sm:p-8 border-b border-[#D9A6AE]/20">

@@ -9,7 +9,7 @@ export const FinalCTA: React.FC = () => {
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
         
         {/* Soft Blush & Blue Banner Card */}
-        <div className="relative overflow-hidden rounded-3xl sm:rounded-[36px] bg-gradient-to-br from-[#CFE8F3]/60 via-[#FFFDFC] to-[#F0D8DC]/50 border border-[#CFE8F3] p-8 sm:p-14 lg:p-20 text-center shadow-[0_12px_40px_rgba(32,58,67,0.04)]">
+        <div className="relative overflow-hidden rounded-3xl sm:rounded-[36px] bg-gradient-to-br from-[#CFE8F3]/60 via-[#F6E3E6] to-[#F0D8DC]/50 border border-[#CFE8F3] p-8 sm:p-14 lg:p-20 text-center shadow-[0_12px_40px_rgba(32,58,67,0.04)]">
           
           {/* Decorative ambient elements */}
           <div className="absolute -top-16 -right-16 w-56 h-56 rounded-full bg-[#CFE8F3]/40 blur-3xl pointer-events-none" />
@@ -18,7 +18,7 @@ export const FinalCTA: React.FC = () => {
           <div className="relative z-10 max-w-2xl mx-auto space-y-6">
             
             {/* Small Brand Badge */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FFFDFC]/90 border border-[#CFE8F3] text-xs font-semibold text-[#203A43] shadow-2xs">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F6E3E6]/90 border border-[#CFE8F3] text-xs font-semibold text-[#203A43] shadow-2xs">
               <Sparkles className="w-3.5 h-3.5 text-[#D9A6AE]" />
               <span className="font-latin tracking-widest text-[11px] uppercase">
                 {CLINIC_CONFIG.CLINIC_NAME_EN}
@@ -52,7 +52,7 @@ export const FinalCTA: React.FC = () => {
                 href={CLINIC_CONFIG.INSTAGRAM_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-[#FFFDFC] text-[#203A43] border border-[#CFE8F3] hover:border-[#D9A6AE] hover:bg-[#F0D8DC]/30 text-sm font-semibold transition-all duration-200"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-[#F6E3E6] text-[#203A43] border border-[#CFE8F3] hover:border-[#D9A6AE] hover:bg-[#F0D8DC]/30 text-sm font-semibold transition-all duration-200"
               >
                 <InstagramIcon className="w-4 h-4 text-[#D9A6AE]" />
                 <span>اینستاگرام کلینیک</span>

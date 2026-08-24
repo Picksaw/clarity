@@ -7,7 +7,7 @@ export const ContactSection: React.FC = () => {
   return (
     <section
       id="contact"
-      className="py-20 lg:py-28 relative bg-[#F7FAFC]"
+      className="py-20 lg:py-28 relative bg-[#E4F0F6]"
       aria-label="اطلاعات تماس و نشانی کلینیک کلاریتی"
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
@@ -28,7 +28,7 @@ export const ContactSection: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
           
           {/* Main Info Card */}
-          <div className="lg:col-span-7 bg-[#FFFDFC] rounded-3xl border border-[#CFE8F3] p-6 sm:p-10 shadow-[0_4px_30px_rgba(32,58,67,0.03)] text-right space-y-8">
+          <div className="lg:col-span-7 bg-[#F6E3E6] rounded-3xl border border-[#CFE8F3] p-6 sm:p-10 shadow-[0_4px_30px_rgba(32,58,67,0.03)] text-right space-y-8">
             
             <div>
               <span className="text-xs font-latin font-bold text-[#69767C] uppercase tracking-wider">
@@ -114,7 +114,7 @@ export const ContactSection: React.FC = () => {
                 href={CLINIC_CONFIG.WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#FFFDFC] text-[#203A43] border border-[#CFE8F3] hover:border-[#9FCFE0] hover:bg-[#CFE8F3]/30 text-xs sm:text-sm font-semibold transition-colors"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#F6E3E6] text-[#203A43] border border-[#CFE8F3] hover:border-[#9FCFE0] hover:bg-[#CFE8F3]/30 text-xs sm:text-sm font-semibold transition-colors"
               >
                 <WhatsAppIcon className="w-4 h-4 text-[#203A43]" />
                 <span>پیام در واتساپ</span>
@@ -124,7 +124,7 @@ export const ContactSection: React.FC = () => {
                 href={CLINIC_CONFIG.INSTAGRAM_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#FFFDFC] text-[#203A43] border border-[#CFE8F3] hover:border-[#D9A6AE] hover:bg-[#F0D8DC]/30 text-xs sm:text-sm font-semibold transition-colors"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#F6E3E6] text-[#203A43] border border-[#CFE8F3] hover:border-[#D9A6AE] hover:bg-[#F0D8DC]/30 text-xs sm:text-sm font-semibold transition-colors"
               >
                 <InstagramIcon className="w-4 h-4 text-[#D9A6AE]" />
                 <span>صفحه اینستاگرام</span>
@@ -134,7 +134,7 @@ export const ContactSection: React.FC = () => {
           </div>
 
           {/* Navigation Apps Section (Balad, Neshan, Google Maps) */}
-          <div id="routing" className="lg:col-span-5 bg-[#FFFDFC] rounded-3xl border border-[#CFE8F3] p-6 sm:p-8 flex flex-col justify-between text-right space-y-6 shadow-[0_4px_30px_rgba(32,58,67,0.03)] scroll-mt-24">
+          <div id="routing" className="lg:col-span-5 bg-[#F6E3E6] rounded-3xl border border-[#CFE8F3] p-6 sm:p-8 flex flex-col justify-between text-right space-y-6 shadow-[0_4px_30px_rgba(32,58,67,0.03)] scroll-mt-24">
             
             <div className="space-y-2">
               <span className="text-xs font-semibold text-[#69767C] tracking-wider uppercase">
@@ -157,11 +157,11 @@ export const ContactSection: React.FC = () => {
                   href={CLINIC_CONFIG.MAP_BALAD_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full flex items-center justify-between p-3.5 rounded-2xl bg-[#F7FAFC] hover:bg-[#CFE8F3]/40 border border-[#CFE8F3] transition-all group"
+                  className="w-full flex items-center justify-between p-3.5 rounded-2xl bg-[#E4F0F6] hover:bg-[#CFE8F3]/40 border border-[#CFE8F3] transition-all group"
                   aria-label="مسیریابی با اپلیکیشن بلد"
                 >
                   <div className="flex items-center gap-3">
-                    <div className="w-9 h-9 rounded-xl bg-[#FFFDFC] border border-[#CFE8F3] flex items-center justify-center text-[#203A43]">
+                    <div className="w-9 h-9 rounded-xl bg-[#F6E3E6] border border-[#CFE8F3] flex items-center justify-center text-[#203A43]">
                       <BaladIcon className="w-4 h-4" />
                     </div>
                     <div className="text-right">
@@ -174,10 +174,10 @@ export const ContactSection: React.FC = () => {
               ) : (
                 <button
                   disabled
-                  className="w-full flex items-center justify-between p-3.5 rounded-2xl bg-[#F7FAFC] border border-[#CFE8F3]/50 opacity-50 cursor-not-allowed"
+                  className="w-full flex items-center justify-between p-3.5 rounded-2xl bg-[#E4F0F6] border border-[#CFE8F3]/50 opacity-50 cursor-not-allowed"
                 >
                   <div className="flex items-center gap-3">
-                    <div className="w-9 h-9 rounded-xl bg-[#FFFDFC] flex items-center justify-center text-[#69767C]">
+                    <div className="w-9 h-9 rounded-xl bg-[#F6E3E6] flex items-center justify-center text-[#69767C]">
                       <BaladIcon className="w-4 h-4" />
                     </div>
                     <span className="text-sm text-[#69767C]">مسیریابی با بلد (غیرفعال)</span>
@@ -191,11 +191,11 @@ export const ContactSection: React.FC = () => {
                   href={CLINIC_CONFIG.MAP_NESHAN_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full flex items-center justify-between p-3.5 rounded-2xl bg-[#F7FAFC] hover:bg-[#CFE8F3]/40 border border-[#CFE8F3] transition-all group"
+                  className="w-full flex items-center justify-between p-3.5 rounded-2xl bg-[#E4F0F6] hover:bg-[#CFE8F3]/40 border border-[#CFE8F3] transition-all group"
                   aria-label="مسیریابی با اپلیکیشن نشان"
                 >
                   <div className="flex items-center gap-3">
-                    <div className="w-9 h-9 rounded-xl bg-[#FFFDFC] border border-[#CFE8F3] flex items-center justify-center text-[#203A43]">
+                    <div className="w-9 h-9 rounded-xl bg-[#F6E3E6] border border-[#CFE8F3] flex items-center justify-center text-[#203A43]">
                       <NeshanIcon className="w-4 h-4" />
                     </div>
                     <div className="text-right">
@@ -208,10 +208,10 @@ export const ContactSection: React.FC = () => {
               ) : (
                 <button
                   disabled
-                  className="w-full flex items-center justify-between p-3.5 rounded-2xl bg-[#F7FAFC] border border-[#CFE8F3]/50 opacity-50 cursor-not-allowed"
+                  className="w-full flex items-center justify-between p-3.5 rounded-2xl bg-[#E4F0F6] border border-[#CFE8F3]/50 opacity-50 cursor-not-allowed"
                 >
                   <div className="flex items-center gap-3">
-                    <div className="w-9 h-9 rounded-xl bg-[#FFFDFC] flex items-center justify-center text-[#69767C]">
+                    <div className="w-9 h-9 rounded-xl bg-[#F6E3E6] flex items-center justify-center text-[#69767C]">
                       <NeshanIcon className="w-4 h-4" />
                     </div>
                     <span className="text-sm text-[#69767C]">مسیریابی با نشان (غیرفعال)</span>
@@ -225,11 +225,11 @@ export const ContactSection: React.FC = () => {
                   href={CLINIC_CONFIG.MAP_GOOGLE_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full flex items-center justify-between p-3.5 rounded-2xl bg-[#F7FAFC] hover:bg-[#CFE8F3]/40 border border-[#CFE8F3] transition-all group"
+                  className="w-full flex items-center justify-between p-3.5 rounded-2xl bg-[#E4F0F6] hover:bg-[#CFE8F3]/40 border border-[#CFE8F3] transition-all group"
                   aria-label="مسیریابی در گوگل مپ"
                 >
                   <div className="flex items-center gap-3">
-                    <div className="w-9 h-9 rounded-xl bg-[#FFFDFC] border border-[#CFE8F3] flex items-center justify-center text-[#203A43]">
+                    <div className="w-9 h-9 rounded-xl bg-[#F6E3E6] border border-[#CFE8F3] flex items-center justify-center text-[#203A43]">
                       <GoogleMapsIcon className="w-4 h-4" />
                     </div>
                     <div className="text-right">
@@ -242,10 +242,10 @@ export const ContactSection: React.FC = () => {
               ) : (
                 <button
                   disabled
-                  className="w-full flex items-center justify-between p-3.5 rounded-2xl bg-[#F7FAFC] border border-[#CFE8F3]/50 opacity-50 cursor-not-allowed"
+                  className="w-full flex items-center justify-between p-3.5 rounded-2xl bg-[#E4F0F6] border border-[#CFE8F3]/50 opacity-50 cursor-not-allowed"
                 >
                   <div className="flex items-center gap-3">
-                    <div className="w-9 h-9 rounded-xl bg-[#FFFDFC] flex items-center justify-center text-[#69767C]">
+                    <div className="w-9 h-9 rounded-xl bg-[#F6E3E6] flex items-center justify-center text-[#69767C]">
                       <GoogleMapsIcon className="w-4 h-4" />
                     </div>
                     <span className="text-sm text-[#69767C]">Google Maps (غیرفعال)</span>

@@ -16,7 +16,7 @@ export const Gallery: React.FC = () => {
   return (
     <section
       id="gallery"
-      className="py-20 lg:py-28 relative bg-[#FFFDFC]"
+      className="py-20 lg:py-28 relative bg-[#F6E3E6]"
       aria-label="گالری تصاویر فضای کلینیک کلاریتی"
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
@@ -47,7 +47,7 @@ export const Gallery: React.FC = () => {
           {CLINIC_IMAGES.gallery.map((item) => (
             <div
               key={item.id}
-              className={`group relative w-full min-w-0 overflow-hidden rounded-2xl sm:rounded-3xl bg-[#F7FAFC] border border-[#CFE8F3]/80 hover:border-[#9FCFE0] transition-all duration-300 shadow-2xs ${classNamesMap[item.id] || 'lg:col-span-4'}`}
+              className={`group relative w-full min-w-0 overflow-hidden rounded-2xl sm:rounded-3xl bg-[#E4F0F6] border border-[#CFE8F3]/80 hover:border-[#9FCFE0] transition-all duration-300 shadow-2xs ${classNamesMap[item.id] || 'lg:col-span-4'}`}
             >
               <OptimizedImage
                 src={item.src}
@@ -71,7 +71,7 @@ export const Gallery: React.FC = () => {
                   </p>
                 </div>
 
-                <div className="w-8 h-8 rounded-full bg-[#FFFDFC]/20 backdrop-blur-sm flex items-center justify-center text-[#FFFDFC] opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300">
+                <div className="w-8 h-8 rounded-full bg-[#F6E3E6]/20 backdrop-blur-sm flex items-center justify-center text-[#FFFDFC] opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300">
                   <Eye className="w-4 h-4" />
                 </div>
               </div>

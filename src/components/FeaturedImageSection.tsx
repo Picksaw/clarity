@@ -5,7 +5,7 @@ import { OptimizedImage } from './OptimizedImage';
 export const FeaturedImageSection: React.FC = () => {
   return (
     <section
-      className="py-16 lg:py-24 relative overflow-hidden bg-[#F7FAFC]"
+      className="py-16 lg:py-24 relative overflow-hidden bg-[#E4F0F6]"
       aria-label="بیانیه هویت و دقت کلینیک کلاریتی"
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
@@ -13,7 +13,7 @@ export const FeaturedImageSection: React.FC = () => {
           
           {/* Large Image (approx 65% width = 8 cols on desktop) */}
           <div className="lg:col-span-8 min-w-0 order-2 lg:order-1">
-            <div className="relative w-full overflow-hidden rounded-2xl sm:rounded-3xl lg:rounded-[32px] bg-[#FFFDFC] border border-[#CFE8F3] shadow-[0_12px_40px_rgba(32,58,67,0.05)] aspect-[16/10] sm:aspect-[16/9]">
+            <div className="relative w-full overflow-hidden rounded-2xl sm:rounded-3xl lg:rounded-[32px] bg-[#F6E3E6] border border-[#CFE8F3] shadow-[0_12px_40px_rgba(32,58,67,0.05)] aspect-[16/10] sm:aspect-[16/9]">
               <OptimizedImage
                 src={CLINIC_IMAGES.featured.src}
                 webpSrc={CLINIC_IMAGES.featured.webpSrc}

@@ -31,7 +31,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
   };
 
   return (
-    <footer className="bg-[#FFFDFC] border-t border-[#CFE8F3] pt-16 pb-12 text-right">
+    <footer className="bg-[#F6E3E6] border-t border-[#CFE8F3] pt-16 pb-12 text-right">
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
         
         {/* Main Footer Content */}
@@ -113,7 +113,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="صفحه اینستاگرام کلینیک کلاریتی"
-                className="w-9 h-9 rounded-full bg-[#F7FAFC] border border-[#CFE8F3] flex items-center justify-center text-[#203A43] hover:border-[#D9A6AE] hover:text-[#D9A6AE] transition-colors"
+                className="w-9 h-9 rounded-full bg-[#E4F0F6] border border-[#CFE8F3] flex items-center justify-center text-[#203A43] hover:border-[#D9A6AE] hover:text-[#D9A6AE] transition-colors"
               >
                 <InstagramIcon className="w-4 h-4" />
               </a>
@@ -123,7 +123,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="واتساپ کلینیک کلاریتی"
-                className="w-9 h-9 rounded-full bg-[#F7FAFC] border border-[#CFE8F3] flex items-center justify-center text-[#203A43] hover:border-[#9FCFE0] hover:text-[#203A43] transition-colors"
+                className="w-9 h-9 rounded-full bg-[#E4F0F6] border border-[#CFE8F3] flex items-center justify-center text-[#203A43] hover:border-[#9FCFE0] hover:text-[#203A43] transition-colors"
               >
                 <WhatsAppIcon className="w-4 h-4" />
               </a>

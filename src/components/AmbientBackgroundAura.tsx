@@ -73,7 +73,7 @@ export const AmbientBackgroundAura: React.FC = () => {
       className="fixed inset-0 pointer-events-none -z-10 overflow-hidden select-none"
     >
       {/* 1. Base Pristine Soft Canvas */}
-      <div className="absolute inset-0 bg-[#F7FAFC]" />
+      <div className="absolute inset-0 bg-[#E4F0F6]" />
 
       {/* 2. Mobile Pure CSS Ambient Glows (Ultra-lightweight, 120 FPS guaranteed) */}
       <div

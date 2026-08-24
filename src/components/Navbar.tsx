@@ -70,7 +70,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigate }) => {
     <header
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         isScrolled
-          ? 'bg-[#FFFDFC]/90 backdrop-blur-md border-b border-[#CFE8F3]/60 py-3 shadow-[0_4px_20px_rgba(32,58,67,0.03)]'
+          ? 'bg-[#F6E3E6]/90 backdrop-blur-md border-b border-[#CFE8F3]/60 py-3 shadow-[0_4px_20px_rgba(32,58,67,0.03)]'
           : 'bg-transparent py-5 lg:py-6 border-b border-transparent'
       }`}
     >
@@ -137,7 +137,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigate }) => {
 
       {/* Mobile Slide-down Drawer Navigation */}
       <div
-        className={`lg:hidden fixed inset-x-0 top-[61px] sm:top-[69px] bg-[#FFFDFC]/98 backdrop-blur-xl border-b border-[#CFE8F3] shadow-xl transition-all duration-300 ease-in-out overflow-hidden z-30 ${
+        className={`lg:hidden fixed inset-x-0 top-[61px] sm:top-[69px] bg-[#F6E3E6]/98 backdrop-blur-xl border-b border-[#CFE8F3] shadow-xl transition-all duration-300 ease-in-out overflow-hidden z-30 ${
           mobileMenuOpen ? 'max-h-[85vh] py-6 opacity-100' : 'max-h-0 py-0 opacity-0 pointer-events-none'
         }`}
       >

@@ -7,7 +7,7 @@ import { OptimizedImage } from './OptimizedImage';
 export const InstagramSection: React.FC = () => {
   return (
     <section
-      className="py-20 lg:py-28 relative bg-[#FFFDFC]"
+      className="py-20 lg:py-28 relative bg-[#F6E3E6]"
       aria-label="صفحه اینستاگرام کلینیک کلاریتی"
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
@@ -31,7 +31,7 @@ export const InstagramSection: React.FC = () => {
               href={CLINIC_CONFIG.INSTAGRAM_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#FFFDFC] text-[#203A43] border border-[#CFE8F3] hover:border-[#D9A6AE] hover:bg-[#F0D8DC]/30 text-xs sm:text-sm font-semibold transition-all duration-200"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#F6E3E6] text-[#203A43] border border-[#CFE8F3] hover:border-[#D9A6AE] hover:bg-[#F0D8DC]/30 text-xs sm:text-sm font-semibold transition-all duration-200"
             >
               <InstagramIcon className="w-4 h-4 text-[#D9A6AE]" />
               <span>مشاهده اینستاگرام</span>
@@ -48,7 +48,7 @@ export const InstagramSection: React.FC = () => {
               href={CLINIC_CONFIG.INSTAGRAM_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="group relative w-full min-w-0 overflow-hidden rounded-xl sm:rounded-2xl bg-[#F7FAFC] border border-[#CFE8F3]/60 aspect-square block"
+              className="group relative w-full min-w-0 overflow-hidden rounded-xl sm:rounded-2xl bg-[#E4F0F6] border border-[#CFE8F3]/60 aspect-square block"
               aria-label={`پست اینستاگرام: ${item.caption}`}
             >
               <OptimizedImage
