@@ -9,7 +9,7 @@ export const FloatingContactDock: React.FC = () => {
       aria-label="راه‌های ارتباط مستقیم سریع"
       className="fixed z-40 right-4 sm:right-6 bottom-5 sm:bottom-6"
     >
-      <div className="flex items-center gap-2 p-1.5 rounded-full bg-[#FFFDFC]/90 backdrop-blur-md border border-[#CFE8F3] shadow-[0_8px_30px_rgba(32,58,67,0.08)]">
+      <div className="flex items-center gap-2 p-1.5 rounded-full bg-[#F6E3E6]/90 backdrop-blur-md border border-[#CFE8F3] shadow-[0_8px_30px_rgba(32,58,67,0.08)]">
         {/* 1. Instagram Button */}
         <a
           href={CLINIC_CONFIG.INSTAGRAM_URL}
@@ -17,7 +17,7 @@ export const FloatingContactDock: React.FC = () => {
           rel="noopener noreferrer"
           aria-label="صفحه اینستاگرام کلینیک کلاریتی"
           title="اینستاگرام کلینیک"
-          className="group relative flex items-center justify-center w-11 h-11 rounded-full bg-[#FFFDFC] text-[#203A43] border border-[#CFE8F3]/60 hover:border-[#D9A6AE] hover:bg-[#F0D8DC]/40 hover:text-[#203A43] transition-all duration-200"
+          className="group relative flex items-center justify-center w-11 h-11 rounded-full bg-[#F6E3E6] text-[#203A43] border border-[#CFE8F3]/60 hover:border-[#D9A6AE] hover:bg-[#F0D8DC]/40 hover:text-[#203A43] transition-all duration-200"
         >
           <InstagramIcon className="w-4 h-4 transition-transform duration-200 group-hover:scale-110" />
           <span className="sr-only">اینستاگرام</span>
@@ -47,7 +47,7 @@ export const FloatingContactDock: React.FC = () => {
           rel="noopener noreferrer"
           aria-label="پیام در واتساپ به کلینیک کلاریتی"
           title="گفت‌وگو در واتساپ"
-          className="group relative flex items-center justify-center w-11 h-11 rounded-full bg-[#FFFDFC] text-[#203A43] border border-[#CFE8F3]/60 hover:border-[#9FCFE0] hover:bg-[#CFE8F3]/40 hover:text-[#203A43] transition-all duration-200"
+          className="group relative flex items-center justify-center w-11 h-11 rounded-full bg-[#F6E3E6] text-[#203A43] border border-[#CFE8F3]/60 hover:border-[#9FCFE0] hover:bg-[#CFE8F3]/40 hover:text-[#203A43] transition-all duration-200"
         >
           <WhatsAppIcon className="w-4 h-4 transition-transform duration-200 group-hover:scale-110" />
           <span className="sr-only">واتساپ</span>

@@ -2,12 +2,12 @@
 
 @layer base {
   :root {
-    --clarity-bg: #F7FAFC;
+    --clarity-bg: #E4F0F6;
     --clarity-blue-soft: #CFE8F3;
     --clarity-sky-muted: #9FCFE0;
     --clarity-blush-soft: #F0D8DC;
     --clarity-deep-blue: #203A43;
-    --clarity-warm-white: #FFFDFC;
+    --clarity-surface: #F6E3E6;
     --clarity-accent: #D9A6AE;
     --clarity-secondary: #69767C;
   }
@@ -83,14 +83,14 @@ html.lenis body {
 
 /* Soft blur & noise-free luxury surfaces */
 .clarity-glass {
-  background: rgba(255, 253, 252, 0.88);
+  background: rgba(246, 227, 230, 0.88);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border: 1px solid rgba(207, 232, 243, 0.6);
 }
 
 .clarity-card {
-  background-color: #FFFDFC;
+  background-color: #F6E3E6;
   border: 1px solid rgba(32, 58, 67, 0.08);
   box-shadow: 0 4px 20px -2px rgba(32, 58, 67, 0.03);
 }
@@ -101,7 +101,7 @@ html.lenis body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #F7FAFC;
+  background: #E4F0F6;
 }
 
 ::-webkit-scrollbar-thumb {

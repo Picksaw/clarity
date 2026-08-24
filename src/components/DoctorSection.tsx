@@ -21,7 +21,7 @@ export const DoctorSection: React.FC<DoctorSectionProps> = ({ onNavigate }) => {
   return (
     <section
       id="doctor"
-      className="py-20 lg:py-28 relative bg-[#F7FAFC]"
+      className="py-20 lg:py-28 relative bg-[#E4F0F6]"
       aria-label="درباره پزشک و رویکرد تخصصی کلینیک"
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
@@ -36,7 +36,7 @@ export const DoctorSection: React.FC<DoctorSectionProps> = ({ onNavigate }) => {
               <div className="absolute -bottom-3 -left-3 sm:-bottom-4 sm:-left-4 w-full h-full rounded-[30px] bg-[#F0D8DC]/40 -z-10" />
 
               {/* Portrait Frame with fixed aspect ratio */}
-              <div className="relative w-full overflow-hidden rounded-[24px] sm:rounded-[26px] bg-[#FFFDFC] border border-[#CFE8F3] shadow-[0_12px_35px_rgba(32,58,67,0.06)] aspect-[3/4]">
+              <div className="relative w-full overflow-hidden rounded-[24px] sm:rounded-[26px] bg-[#F6E3E6] border border-[#CFE8F3] shadow-[0_12px_35px_rgba(32,58,67,0.06)] aspect-[3/4]">
                 <OptimizedImage
                   src={CLINIC_IMAGES.doctor.src}
                   webpSrc={CLINIC_IMAGES.doctor.webpSrc}
@@ -49,7 +49,7 @@ export const DoctorSection: React.FC<DoctorSectionProps> = ({ onNavigate }) => {
                 <div className="absolute inset-0 bg-gradient-to-t from-[#203A43]/40 via-transparent to-transparent pointer-events-none z-20" />
                 
                 {/* Floating badge inside portrait */}
-                <div className="absolute bottom-3.5 right-3.5 left-3.5 sm:bottom-4 sm:right-4 sm:left-4 p-3 rounded-xl bg-[#FFFDFC]/95 backdrop-blur-md border border-[#CFE8F3] text-right z-30">
+                <div className="absolute bottom-3.5 right-3.5 left-3.5 sm:bottom-4 sm:right-4 sm:left-4 p-3 rounded-xl bg-[#F6E3E6]/95 backdrop-blur-md border border-[#CFE8F3] text-right z-30">
                   <span className="text-xs font-bold text-[#203A43] block">
                     {CLINIC_CONFIG.DOCTOR_NAME}
                   </span>

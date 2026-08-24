@@ -70,7 +70,7 @@ export const Services: React.FC<ServicesProps> = ({ onNavigate }) => {
   return (
     <section
       id="services"
-      className="py-20 lg:py-28 relative bg-[#F7FAFC]"
+      className="py-20 lg:py-28 relative bg-[#E4F0F6]"
       aria-label="بخش خدمات کلینیک کلاریتی"
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
@@ -113,7 +113,7 @@ export const Services: React.FC<ServicesProps> = ({ onNavigate }) => {
                 onMouseEnter={() => setHoveredIndex(index)}
                 onMouseLeave={() => setHoveredIndex(null)}
                 className={`group relative transition-all duration-300 py-8 lg:py-10 px-4 sm:px-6 rounded-2xl w-full text-right ${
-                  isHovered ? 'bg-[#FFFDFC] shadow-[0_8px_30px_rgba(32,58,67,0.04)]' : 'bg-transparent'
+                  isHovered ? 'bg-[#F6E3E6] shadow-[0_8px_30px_rgba(32,58,67,0.04)]' : 'bg-transparent'
                 }`}
                 aria-label={`جزئیات ${service.name}`}
               >
@@ -182,7 +182,7 @@ export const Services: React.FC<ServicesProps> = ({ onNavigate }) => {
       {selectedService && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#203A43]/60 backdrop-blur-sm" role="dialog" aria-modal="true">
           <div
-            className="relative w-full max-w-2xl bg-[#FFFDFC] rounded-[24px] shadow-2xl transform-gpu animate-modal-fade-in"
+            className="relative w-full max-w-2xl bg-[#F6E3E6] rounded-[24px] shadow-2xl transform-gpu animate-modal-fade-in"
           >
             {/* Header */}
             <div className="flex items-center justify-between p-6 sm:p-8 border-b border-[#D9A6AE]/20">
@@ -263,7 +263,7 @@ export const Services: React.FC<ServicesProps> = ({ onNavigate }) => {
                   </button>
                   <button
                     onClick={closeServiceModal}
-                    className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#FFFDFC] text-[#203A43] border-2 border-[#D9A6AE]/40 hover:border-[#D9A6AE] hover:bg-[#F0D8DC]/40 text-sm font-semibold transition-all"
+                    className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#F6E3E6] text-[#203A43] border-2 border-[#D9A6AE]/40 hover:border-[#D9A6AE] hover:bg-[#F0D8DC]/40 text-sm font-semibold transition-all"
                   >
                     بستن
                   </button>

@@ -8,7 +8,7 @@ export const Process: React.FC = () => {
   return (
     <section
       id="process"
-      className="py-20 lg:py-28 relative bg-[#F7FAFC]"
+      className="py-20 lg:py-28 relative bg-[#E4F0F6]"
       aria-label="مراحل مراجعه و مراقبت در کلینیک کلاریتی"
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
@@ -38,7 +38,7 @@ export const Process: React.FC = () => {
               return (
                 <div
                   key={step.numEn}
-                  className="group relative flex flex-col items-start text-right p-6 sm:p-7 rounded-2xl sm:rounded-3xl bg-[#FFFDFC] border border-[#CFE8F3] hover:border-[#9FCFE0] shadow-[0_4px_20px_rgba(32,58,67,0.03)] hover:shadow-[0_8px_30px_rgba(32,58,67,0.06)] transition-all duration-300"
+                  className="group relative flex flex-col items-start text-right p-6 sm:p-7 rounded-2xl sm:rounded-3xl bg-[#F6E3E6] border border-[#CFE8F3] hover:border-[#9FCFE0] shadow-[0_4px_20px_rgba(32,58,67,0.03)] hover:shadow-[0_8px_30px_rgba(32,58,67,0.06)] transition-all duration-300"
                 >
                   {/* Step Number Badge */}
                   <div className="w-full flex items-center justify-between mb-6">

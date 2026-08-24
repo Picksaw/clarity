@@ -112,7 +112,7 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
               {/* New image container - hexagonal/rounded shape with border */}
               <div
                 ref={imageRef}
-                className="relative w-full aspect-[4/5] sm:aspect-[5/6] lg:aspect-[3/4] overflow-hidden rounded-[32px] bg-[#FFFDFC] border-2 border-[#D9A6AE]/30 shadow-2xl transform-gpu hover:scale-102 transition-transform duration-700 ease-out"
+                className="relative w-full aspect-[4/5] sm:aspect-[5/6] lg:aspect-[3/4] overflow-hidden rounded-[32px] bg-[#F6E3E6] border-2 border-[#D9A6AE]/30 shadow-2xl transform-gpu hover:scale-102 transition-transform duration-700 ease-out"
               >
                 <OptimizedImage
                   src={CLINIC_IMAGES.hero.src}
@@ -134,7 +134,7 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
               {/* New floating badge - positioned differently */}
               <div
                 ref={floatingElementRef}
-                className="absolute -top-6 -left-6 p-4 rounded-2xl bg-[#FFFDFC]/95 backdrop-blur-lg border border-[#D9A6AE]/40 shadow-lg max-w-[220px] z-20"
+                className="absolute -top-6 -left-6 p-4 rounded-2xl bg-[#F6E3E6]/95 backdrop-blur-lg border border-[#D9A6AE]/40 shadow-lg max-w-[220px] z-20"
               >
                 <div className="flex items-center gap-2">
                   <div className="w-2 h-2 rounded-full bg-[#D9A6AE]" />
@@ -198,7 +198,7 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
               <a
                 href="#contact"
                 onClick={(e) => handleCtaClick(e, '#contact')}
-                className="group w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 py-4 rounded-full bg-[#FFFDFC] text-[#203A43] border-2 border-[#D9A6AE]/40 hover:border-[#D9A6AE] hover:bg-[#F0D8DC]/40 text-sm font-semibold transition-all duration-200"
+                className="group w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 py-4 rounded-full bg-[#F6E3E6] text-[#203A43] border-2 border-[#D9A6AE]/40 hover:border-[#D9A6AE] hover:bg-[#F0D8DC]/40 text-sm font-semibold transition-all duration-200"
               >
                 <PhoneCall className="w-4 h-4 text-[#D9A6AE] group-hover:text-[#203A43]" />
                 <span>{CLINIC_TEXT.hero.secondaryCta}</span>
